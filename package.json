@@ -1,6 +1,6 @@
 {
   "name": "remotion-sst",
-  "version": "0.0.11",
+  "version": "0.0.11-lineaje-01",
   "main": "src/index.ts",
   "workspaces": [
     "example"
@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/karelnagel/remotion-sst.git"
+    "url": "https://github.com/lineaje-labs-gos/karelnagel-remotion-sst"
   },
   "dependencies": {
     "@aws-sdk/middleware-retry": "^3.374.0",
